@@ -20,7 +20,7 @@
 <line x1="253" y1="28" x2="253" y2="170" stroke="#241c38"/>
 <line x1="507" y1="28" x2="507" y2="170" stroke="#241c38"/>
 <g class="row" style="animation-delay:.6s">
-  <text x="127" y="79" class="big" text-anchor="middle">27</text>
+  <text x="127" y="79" class="big" text-anchor="middle">28</text>
   <text x="127" y="115" class="lbl" text-anchor="middle">Total Contributions</text>
   <text x="127" y="141" class="date" text-anchor="middle">Dec 14, 2025 - Present</text>
 </g>
