@@ -5,9 +5,9 @@
 <img src="https://img.shields.io/badge/Intern-Pincodedweb%20Technology-a78bfa?style=for-the-badge&logo=hackthebox&logoColor=a78bfa&labelColor=0d0a16" alt="Intern at Pincodedweb Technology"/>
 <img src="https://komarev.com/ghpvc/?username=nandani-9&style=for-the-badge&color=a78bfa&label=PROFILE+VIEWS" alt="Profile views"/>
 <img src="https://img.shields.io/github/followers/nandani-9?style=for-the-badge&color=f472b6&labelColor=0d0a16&logo=github&logoColor=f472b6&label=FOLLOWERS" alt="Followers"/>
+<a href="https://www.linkedin.com/in/nandani-juyal-4a82b6396/"><img src="https://img.shields.io/badge/LinkedIn-Nandani%20Juyal-a78bfa?style=for-the-badge&logo=linkedin&logoColor=a78bfa&labelColor=0d0a16" alt="LinkedIn: Nandani Juyal"/></a>
 <!--
-  To add LinkedIn and email badges, fill in your details and move these two lines above this comment:
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-Nandani%20Juyal-a78bfa?style=for-the-badge&logo=linkedin&logoColor=a78bfa&labelColor=0d0a16"/></a>
+  To add an email badge, fill in your email and move this line above this comment:
   <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-say%20hi-f472b6?style=for-the-badge&logo=gmail&logoColor=f472b6&labelColor=0d0a16"/></a>
 -->
 
