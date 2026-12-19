@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-label="Nandani Juyal: Cybersecurity | Systems Programming | Full Stack Development">
+<style>
+  .t { font: 700 46px 'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #ffffff; text-anchor: middle; }
+  .s { font: 600 19px 'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #ffffff; text-anchor: middle; opacity: .92; }
+  .fade { opacity: 0; animation: fade 1.2s ease-out .1s forwards; }
+  .fade2 { opacity: 0; animation: fade 1.2s ease-out .45s forwards; }
+  @keyframes fade { to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .fade, .fade2 { opacity: 1; } }
+</style>
+<path d="M0 150 C 180 200, 360 130, 560 166 S 860 190, 1000 146 V 0 H 0 Z" fill="#4c1d95"/>
+<path d="M0 166 C 220 212, 420 154, 640 180 S 900 204, 1000 174 V 0 H 0 Z" fill="#5b21b6"/>
+<g class="fade"><text x="500.0" y="87" class="t">Nandani Juyal</text></g>
+<g class="fade2"><text x="500.0" y="126" class="s">Cybersecurity | Systems Programming | Full Stack Development</text></g>
+</svg>

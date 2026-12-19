@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" role="img" aria-label="04 // CONTRIBUTIONS">
+<defs>
+  <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="6" y1="0" x2="994" y2="0">
+    <stop offset="0" stop-color="#f472b6"/><stop offset=".25" stop-color="#a78bfa"/>
+    <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<style>
+  .n { font: 700 14px 'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,Menlo,monospace; fill: #f472b6; letter-spacing: 2px; }
+  .t { font: 800 26px 'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,Menlo,monospace; fill: #1f1530; letter-spacing: 4px; }
+  .h { font: 500 12px 'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,Menlo,monospace; fill: #6e7781; letter-spacing: 1px; }
+  .rv { clip-path: inset(0 100% 0 0); animation: rv .9s steps(13) forwards; }
+  .line { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 1.6s cubic-bezier(.6,0,.2,1) .2s forwards; }
+  .run { opacity: 0; animation: run 3.5s linear 1.8s infinite; }
+  .node { transform-box: fill-box; transform-origin: center; animation: node 2.2s ease-in-out infinite; }
+  @keyframes rv { to { clip-path: inset(0 0 0 0); } }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes run { 0% { transform: translateX(0); opacity: 0; } 5%, 95% { opacity: 1; } 100% { transform: translateX(640px); opacity: 0; } }
+  @keyframes node { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.7); opacity: .35; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .rv { clip-path: none !important; } }
+</style>
+<text x="6" y="30" class="n">04 //</text>
+<text x="66" y="31" class="t rv">CONTRIBUTIONS</text>
+<text x="994" y="30" class="h" text-anchor="end">~/activity</text>
+<line x1="6" y1="52" x2="994" y2="52" stroke="#d0d7de" stroke-width="1"/>
+<line x1="6" y1="52" x2="994" y2="52" stroke="url(#g)" stroke-width="2" class="line"/>
+<circle cx="6" cy="52" r="4" fill="#f472b6" class="node"/>
+<rect x="6" y="50" width="56" height="4" rx="2" fill="#a78bfa" class="run"/>
+</svg>

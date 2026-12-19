@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" role="img" aria-label="Most Used Languages">
+<style>
+  .title { font: 600 18px 'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #a78bfa; }
+  .stat { font: 600 14px 'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #d0cbe0; }
+  .bold { font-weight: 700; }
+  .lang { font: 400 11px 'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #d0cbe0; }
+  .big { font: 700 28px 'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #ffffff; }
+  .lbl { font: 400 14px 'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #d0cbe0; }
+  .lblc { font: 700 14px 'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #a78bfa; }
+  .date { font: 400 12px 'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #7d8590; }
+  .row { opacity: 0; animation: fade .3s ease-in-out forwards; }
+  .grow { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1s ease-in-out forwards; }
+  @keyframes fade { to { opacity: 1; } }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .row { opacity: 1; } .grow { transform: none; } }
+</style>
+<rect x=".5" y=".5" rx="14" width="466" height="194" fill="#0d0a16" stroke="#241c38"/>
+<text x="25" y="35" class="title">Most Used Languages</text>
+<text x="25" y="80" class="lang">first sync pending…</text></svg>

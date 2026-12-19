@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="80" viewBox="0 0 1000 80" role="img" aria-label="End of file">
+<defs>
+  <linearGradient id="fl" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0">
+    <stop offset="0" stop-color="#a78bfa" stop-opacity="0"/><stop offset=".5" stop-color="#a78bfa" stop-opacity=".7"/>
+    <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<style>
+  .t { font: 700 13px 'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,Menlo,monospace; fill: #1f1530; letter-spacing: 3px; }
+  .s { font: 500 11px 'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,Menlo,monospace; fill: #6e7781; letter-spacing: 1px; }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .rv { clip-path: none !important; } }
+</style>
+<line x1="0" y1="22" x2="1000" y2="22" stroke="url(#fl)"/>
+<text x="500.0" y="50" class="t" text-anchor="middle">[ EOF ]  thanks for stopping by<tspan fill="#a78bfa" class="blink"> _</tspan></text>
+<text x="500.0" y="70" class="s" text-anchor="middle">github.com/nandani-9</text>
+</svg>
