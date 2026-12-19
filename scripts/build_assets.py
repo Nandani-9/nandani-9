@@ -21,7 +21,7 @@ USERNAME = "nandani-9"
 NAME = "Nandani Juyal"
 SUBTITLE = "Cybersecurity | Systems Programming | Full Stack Development"
 PROMPT = "nandani@kernel"
-WHOAMI = "nandani juyal  ·  cs student  ·  cybersecurity intern"
+WHOAMI = "nandani juyal  ·  cs student  ·  full stack dev intern"
 FOCUS = [
     ("security", "caesar cipher, image encryption, keystroke capture, packet sniffing"),
     ("systems", "a mini OS in C: heap allocator, processes, deadlock detection"),

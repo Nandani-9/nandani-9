@@ -20,7 +20,7 @@
   <img src="./assets/dark/h-about.svg" width="100%" alt="01 // About"/>
 </picture>
 
-<img src="./assets/terminal.svg" width="100%" alt="whoami: Nandani Juyal, CS student and cybersecurity intern. Security tools, a mini OS in C, an x86 boot sector, and a full-stack bus tracker."/>
+<img src="./assets/terminal.svg" width="100%" alt="whoami: Nandani Juyal, CS student and full stack dev intern. Security tools, a mini OS in C, an x86 boot sector, and a full-stack bus tracker."/>
 
 <br/>
 
