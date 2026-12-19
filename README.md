@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Nandani Juyal: Cybersecurity | Systems Programming | Full Stack Development"/>
 
-<img src="https://img.shields.io/badge/Intern-Prodigy%20InfoTech-a78bfa?style=for-the-badge&logo=hackthebox&logoColor=a78bfa&labelColor=0d0a16" alt="Cybersecurity intern at Prodigy InfoTech"/>
+<img src="https://img.shields.io/badge/Intern-Pincodedweb%20Technology-a78bfa?style=for-the-badge&logo=hackthebox&logoColor=a78bfa&labelColor=0d0a16" alt="Intern at Pincodedweb Technology"/>
 <img src="https://komarev.com/ghpvc/?username=nandani-9&style=for-the-badge&color=a78bfa&label=PROFILE+VIEWS" alt="Profile views"/>
 <img src="https://img.shields.io/github/followers/nandani-9?style=for-the-badge&color=f472b6&labelColor=0d0a16&logo=github&logoColor=f472b6&label=FOLLOWERS" alt="Followers"/>
 <!--
