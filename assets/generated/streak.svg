@@ -30,7 +30,7 @@
   <path d="M380 20 c6 7 9 12 5 19 c-2 3-6 4-10 3 c-5-2-6-8-3-12 c1 3 3 4 5 4 c-2-5 0-10 3-14 z" fill="#f472b6"/>
   <text x="380" y="81" class="big" text-anchor="middle">0</text>
   <text x="380" y="140" class="lblc" text-anchor="middle">Current Streak</text>
-  <text x="380" y="164" class="date" text-anchor="middle">Dec 22, 2026</text>
+  <text x="380" y="164" class="date" text-anchor="middle">Dec 23, 2026</text>
 </g>
 <g class="row" style="animation-delay:.8s">
   <text x="633" y="79" class="big" text-anchor="middle">2</text>
